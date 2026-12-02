@@ -1,0 +1,1543 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nwaekelumma Stephanie Chiagoziem C. | Igbo Language Evaluation Portfolio (THOTH AI)</title>
+  <meta name="description" content="Editorial portfolio of Nwaekelumma Stephanie Chiagoziem C., Computer Science graduate (Baze University, 2026) and Intermediate Igbo Language Contributor applying to THOTH AI as an Igbo Language Labeler.">
+  <meta name="author" content="Nwaekelumma Stephanie Chiagoziem C.">
+  <meta name="keywords" content="Igbo Language Labeler, THOTH AI, Igbo NLP, Data Annotation, Linguistic Quality Assurance, Onwu Orthography, Nwaekelumma Stephanie Chiagoziem">
+
+  <!-- Google Fonts: Newsreader (Editorial Serif), Inter (UI/Body), JetBrains Mono (Annotation Metadata) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: '#FAF9F6',
+            surface: '#FFFFFF',
+            ink: '#1A1D1F',
+            slateMuted: '#525B65',
+            forest: {
+              DEFAULT: '#1B4D3E',
+              light: '#EBF3F0',
+              border: '#B8D4CA'
+            },
+            amberFlag: {
+              DEFAULT: '#9A5B13',
+              light: '#FDF6EC',
+              border: '#EBD3B0'
+            },
+            hairline: '#E2E5E9'
+          },
+          fontFamily: {
+            serif: ['Newsreader', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF9F6;
+      color: #1A1D1F;
+      font-family: 'Inter', system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .editorial-serif {
+      font-family: 'Newsreader', Georgia, serif;
+    }
+
+    .mono-tag {
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* Subtle editorial table styling */
+    .editorial-table th {
+      font-size: 0.72rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #525B65;
+      background-color: #F4F3EF;
+      border-bottom: 1px solid #E2E5E9;
+      padding: 0.75rem 1rem;
+      text-align: left;
+      font-weight: 600;
+    }
+
+    .editorial-table td {
+      padding: 0.9rem 1rem;
+      border-bottom: 1px solid #E2E5E9;
+      vertical-align: top;
+      font-size: 0.875rem;
+      line-height: 1.55;
+    }
+
+    .editorial-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* Custom scrollbar for horizontal tables on mobile */
+    .table-wrap::-webkit-scrollbar {
+      height: 6px;
+    }
+    .table-wrap::-webkit-scrollbar-track {
+      background: #F4F3EF;
+    }
+    .table-wrap::-webkit-scrollbar-thumb {
+      background: #CBD2D9;
+      border-radius: 9999px;
+    }
+
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background-color: #FFFFFF;
+      }
+      section {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body class="selection:bg-forest-light selection:text-forest">
+
+  <!-- Sticky Editorial Navigation -->
+  <header class="sticky top-0 z-40 bg-paper/95 backdrop-blur border-b border-hairline no-print">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="#top" class="flex items-center gap-3 group">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded bg-forest text-white font-mono text-xs font-semibold tracking-tight">
+            IG:QA
+          </span>
+          <div class="leading-tight">
+            <span class="block text-sm font-semibold text-ink group-hover:text-forest transition-colors">Nwaekelumma S. C. C.</span>
+            <span class="block font-mono text-[11px] text-slateMuted">THOTH AI Application Dossier</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-6 text-xs font-medium text-slateMuted">
+          <a href="#introduction" class="hover:text-forest transition-colors">A. Profile</a>
+          <a href="#language-profile" class="hover:text-forest transition-colors">B. Proficiency</a>
+          <a href="#annotation-lab" class="hover:text-forest transition-colors">C. Annotation Lab</a>
+          <a href="#mt-evaluation" class="hover:text-forest transition-colors">D. MT Review</a>
+          <a href="#qa-system" class="hover:text-forest transition-colors">E. QA System</a>
+          <a href="#dialect-context" class="hover:text-forest transition-colors">F. Dialect &amp; Context</a>
+          <a href="#case-study" class="hover:text-forest transition-colors">G. Case Study</a>
+          <a href="#tools-references" class="hover:text-forest transition-colors">H. Tools</a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <button onclick="window.print()" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-hairline bg-surface text-xs font-medium text-ink hover:border-forest hover:text-forest transition-colors" title="Print or Save Dossier as PDF">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>
+            Export PDF
+          </button>
+
+          <!-- Mobile Menu Button -->
+          <button id="mobile-menu-btn" type="button" class="lg:hidden inline-flex items-center justify-center p-2 rounded border border-hairline bg-surface text-ink hover:bg-forest-light" aria-label="Toggle Navigation">
+            <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-hairline bg-surface px-4 py-4 space-y-2">
+      <div class="grid grid-cols-2 gap-2 text-xs font-medium text-ink">
+        <a href="#introduction" class="p-2.5 rounded hover:bg-paper border border-transparent hover:border-hairline">A. Introduction</a>
+        <a href="#language-profile" class="p-2.5 rounded hover:bg-paper border border-transparent hover:border-hairline">B. Language Profile</a>
+        <a href="#annotation-lab" class="p-2.5 rounded hover:bg-paper border border-transparent hover:border-hairline">C. Annotation Lab</a>
+        <a href="#mt-evaluation" class="p-2.5 rounded hover:bg-paper border border-transparent hover:border-hairline">D. MT Evaluation</a>
+        <a href="#qa-system" class="p-2.5 rounded hover:bg-paper border border-transparent hover:border-hairline">E. QA System</a>
+        <a href="#dialect-context" class="p-2.5 rounded hover:bg-paper border border-transparent hover:border-hairline">F. Dialect &amp; Context</a>
+        <a href="#case-study" class="p-2.5 rounded hover:bg-paper border border-transparent hover:border-hairline">G. Case Study</a>
+        <a href="#tools-references" class="p-2.5 rounded hover:bg-paper border border-transparent hover:border-hairline">H. Tools &amp; Sources</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-16 sm:space-y-20">
+
+    <!-- ===================================================================== -->
+    <!-- SECTION A: INTRODUCTION / EDITORIAL MASTHEAD                           -->
+    <!-- ===================================================================== -->
+    <section id="introduction" class="border-b border-hairline pb-12 sm:pb-16">
+      <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-6 border-b border-hairline text-xs font-mono text-slateMuted">
+        <span>PORTFOLIO DOSSIER // ROLE APPLICATION: IGBO LANGUAGE LABELER (THOTH AI)</span>
+        <span>DOCUMENT STATUS: INDEPENDENT DEMONSTRATION</span>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+        <div class="lg:col-span-8 space-y-5">
+          <p class="text-xs font-mono uppercase tracking-widest text-forest font-semibold">
+            Igbo Language Evaluation &amp; Data Annotation Portfolio
+          </p>
+          <h1 class="text-3xl sm:text-4xl lg:text-[42px] font-medium text-ink leading-[1.16] tracking-tight">
+            Nwaekelumma Stephanie Chiagoziem C.
+          </h1>
+          <p class="text-base sm:text-lg text-slateMuted font-normal leading-relaxed">
+            Computer Science Undergraduate (Baze University, 2026) &bull; Intermediate Igbo Language Contributor &bull; Structured Documentation &amp; Quality Review Specialist
+          </p>
+
+          <div class="pt-2 space-y-4 text-[15px] text-ink/90 leading-relaxed">
+            <p>
+              I am applying for the <strong class="font-semibold text-ink">Igbo Language Labeler</strong> role at <strong class="font-semibold text-ink">THOTH AI</strong>. My background combines formal training in Computer Science with hands-on operational record-keeping, technical note-taking, and everyday community fluency in Igbo.
+            </p>
+            <p>
+              Rather than overstating my linguistic scope, I position myself transparently as an <strong class="font-semibold text-ink">intermediate Igbo contributor</strong> who understands standard written conventions, everyday conversational Igbo, and structured evaluation protocols, while consistently flagging dialect-dense, idiomatic, or ambiguous items for senior fluent review instead of guessing.
+            </p>
+          </div>
+        </div>
+
+        <!-- Candidate Metadata Card -->
+        <aside class="lg:col-span-4 bg-surface border border-hairline rounded-lg p-5 sm:p-6 space-y-4">
+          <div class="border-b border-hairline pb-3">
+            <span class="font-mono text-[11px] uppercase tracking-wider text-slateMuted">Candidate Record</span>
+            <h2 class="text-lg font-medium text-ink mt-0.5">Applicant Summary</h2>
+          </div>
+
+          <dl class="space-y-3 text-sm">
+            <div>
+              <dt class="font-mono text-[11px] uppercase text-slateMuted">Location</dt>
+              <dd class="font-medium text-ink">Abuja, Nigeria (WAT / UTC+1)</dd>
+            </div>
+            <div>
+              <dt class="font-mono text-[11px] uppercase text-slateMuted">Academic Qualification</dt>
+              <dd class="font-medium text-ink">B.Sc. Computer Science, Baze University (Graduating 2026)</dd>
+            </div>
+            <div>
+              <dt class="font-mono text-[11px] uppercase text-slateMuted">Language Profile</dt>
+              <dd class="font-medium text-ink">English (Fluent, Professional Working) &bull; Igbo (Intermediate, Self-Assessed)</dd>
+            </div>
+            <div>
+              <dt class="font-mono text-[11px] uppercase text-slateMuted">Core Operational Strengths</dt>
+              <dd class="text-slateMuted leading-snug mt-0.5">Guideline adherence, orthographic verification, ambiguity escalation, spreadsheet/schema logging</dd>
+            </div>
+          </dl>
+
+          <div class="pt-2 border-t border-hairline">
+            <p class="text-xs text-slateMuted leading-relaxed">
+              <strong class="text-ink">Transparency Notice:</strong> All annotation tables and evaluation exercises in this portfolio are independent practice demonstrations created specifically for this application, not prior commercial annotation contracts.
+            </p>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Transferable Evidence Pillars -->
+      <div class="mt-10 pt-8 border-t border-hairline">
+        <h3 class="text-xs font-mono uppercase tracking-wider text-slateMuted mb-4">
+          Verified Background &amp; Transferable Evidence to Data Annotation
+        </h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div class="bg-surface border border-hairline rounded-lg p-5 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-xs text-forest font-semibold">EVIDENCE // 01</span>
+              <span class="font-mono text-[11px] text-slateMuted">Aegis Academy</span>
+            </div>
+            <h4 class="font-serif text-lg font-medium text-ink">Structured Records &amp; Policy Execution</h4>
+            <p class="text-sm text-slateMuted leading-relaxed">
+              Founded and coordinated Aegis Academy. Drafted written enrollment policies, designed programme timetables, maintained consistent learner datasets in Google Sheets and Notion, and handled parent and adult learner enquiries with clear documentation.
+            </p>
+          </div>
+
+          <div class="bg-surface border border-hairline rounded-lg p-5 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-xs text-forest font-semibold">EVIDENCE // 02</span>
+              <span class="font-mono text-[11px] text-slateMuted">DevFest Abuja 2026</span>
+            </div>
+            <h4 class="font-serif text-lg font-medium text-ink">Spoken-to-Written Synthesis</h4>
+            <p class="text-sm text-slateMuted leading-relaxed">
+              Served as a volunteer note-taker and content team contributor at DevFest Abuja 2026, converting fast-paced spoken technical presentations into concise, structured, and accurate written summaries under live event constraints.
+            </p>
+          </div>
+
+          <div class="bg-surface border border-hairline rounded-lg p-5 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-xs text-forest font-semibold">EVIDENCE // 03</span>
+              <span class="font-mono text-[11px] text-slateMuted">B.Sc. Thesis (81 Pages)</span>
+            </div>
+            <h4 class="font-serif text-lg font-medium text-ink">Long-Form Methodological Rigour</h4>
+            <p class="text-sm text-slateMuted leading-relaxed">
+              Authored an approximately 81-page final-year Computer Science project report documenting system methodology, evaluation results, and technical decisions, demonstrating sustained attention to formatting, terminology consistency, and auditability.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION B: LANGUAGE PROFILE & BOUNDARY MATRIX                         -->
+    <!-- ===================================================================== -->
+    <section id="language-profile" class="space-y-6">
+      <div class="space-y-2">
+        <span class="font-mono text-xs uppercase tracking-wider text-forest font-semibold">Section B // Linguistic Scope &amp; Boundaries</span>
+        <h2 class="text-2xl sm:text-3xl font-medium text-ink">Language Profile &amp; Verification Boundaries</h2>
+        <p class="text-sm sm:text-base text-slateMuted max-w-3xl leading-relaxed">
+          Accurate data labeling depends as much on knowing what an annotator can verify independently as on knowing when to escalate. Below is an explicit breakdown of my working proficiencies and operational boundaries.
+        </p>
+      </div>
+
+      <!-- Proficiency Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div class="bg-surface border border-hairline rounded-lg p-6 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="font-mono text-xs font-semibold text-forest bg-forest-light border border-forest-border px-2.5 py-0.5 rounded">
+              FLUENT // PROFESSIONAL WORKING
+            </span>
+            <span class="font-mono text-xs text-slateMuted">ISO 639-1: en</span>
+          </div>
+          <h3 class="text-xl font-medium text-ink">English Language</h3>
+          <p class="text-sm text-slateMuted leading-relaxed">
+            Full professional command for interpreting complex annotation guidelines, authoring precise error taxonomies, documenting edge cases, comparing source semantics, and communicating clear quality reports to international project managers.
+          </p>
+        </div>
+
+        <div class="bg-surface border border-hairline rounded-lg p-6 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="font-mono text-xs font-semibold text-amberFlag bg-amberFlag-light border border-amberFlag-border px-2.5 py-0.5 rounded">
+              INTERMEDIATE // SELF-ASSESSED
+            </span>
+            <span class="font-mono text-xs text-slateMuted">ISO 639-1: ig</span>
+          </div>
+          <h3 class="text-xl font-medium text-ink">Igbo Language</h3>
+          <p class="text-sm text-slateMuted leading-relaxed">
+            Comprehends and uses everyday conversational and community Igbo. Familiar with standard Ọnwụ (1961) orthography, diacritics, and common syntactic patterns, while acknowledging limitations in deep regional dialects, classical proverbs, and specialized domain terminology.
+          </p>
+        </div>
+      </div>
+
+      <!-- Operational Capability Matrix -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 pt-2">
+        <!-- Confident Scope -->
+        <div class="bg-surface border border-forest-border rounded-lg overflow-hidden">
+          <div class="bg-forest-light px-5 py-3.5 border-b border-forest-border flex items-center justify-between">
+            <h3 class="text-base font-semibold text-forest font-sans">1. Areas Handled Confidently</h3>
+            <span class="font-mono text-[11px] text-forest">DIRECT EXECUTION</span>
+          </div>
+          <ul class="p-5 space-y-3 text-sm text-ink/90">
+            <li class="flex items-start gap-2.5">
+              <span class="font-mono text-forest font-bold mt-0.5">+</span>
+              <span><strong class="font-semibold">Everyday &amp; Community Igbo:</strong> Greetings, daily requests, instructional prompts, informational notices, and common conversational exchanges.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="font-mono text-forest font-bold mt-0.5">+</span>
+              <span><strong class="font-semibold">Ọnwụ (1961) Orthography Verification:</strong> Checking required sub-dots on vowels (<span class="font-mono bg-paper px-1 rounded">ị, ọ, ụ</span>) and the over-dot on the syllabic nasal (<span class="font-mono bg-paper px-1 rounded">ṅ</span>).</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="font-mono text-forest font-bold mt-0.5">+</span>
+              <span><strong class="font-semibold">Language Identification &amp; Code-Switching:</strong> Distinguishing Standard Igbo, Nigerian Pidgin, English, and mixed Igbo-English utterances.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="font-mono text-forest font-bold mt-0.5">+</span>
+              <span><strong class="font-semibold">Structural &amp; Consistency Audits:</strong> Verifying sentence types, punctuation, spacing, and guideline compliance across tabular datasets.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="font-mono text-forest font-bold mt-0.5">+</span>
+              <span><strong class="font-semibold">Ambiguity Detection:</strong> Identifying un-diacritized homographs (such as <span class="font-mono bg-paper px-1 rounded">akwa</span> or <span class="font-mono bg-paper px-1 rounded">oke</span>) that require surrounding context.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Escalated Scope -->
+        <div class="bg-surface border border-amberFlag-border rounded-lg overflow-hidden">
+          <div class="bg-amberFlag-light px-5 py-3.5 border-b border-amberFlag-border flex items-center justify-between">
+            <h3 class="text-base font-semibold text-amberFlag font-sans">2. Areas Escalated for Senior Linguistic Review</h3>
+            <span class="font-mono text-[11px] text-amberFlag">MANDATORY REVIEW FLAG</span>
+          </div>
+          <ul class="p-5 space-y-3 text-sm text-ink/90">
+            <li class="flex items-start gap-2.5">
+              <span class="font-mono text-amberFlag font-bold mt-0.5">!</span>
+              <span><strong class="font-semibold">Deep Regional Dialect Variations:</strong> Specialized lexical or phonological forms specific to rural varieties (e.g., certain Nsukka, Abakaliki, or Mbaise localisms) outside standard written Igbo.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="font-mono text-amberFlag font-bold mt-0.5">!</span>
+              <span><strong class="font-semibold">Complex Idioms &amp; Proverbs (Ilu):</strong> Figurative expressions where literal word-by-word reading diverges from pragmatic cultural meaning.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="font-mono text-amberFlag font-bold mt-0.5">!</span>
+              <span><strong class="font-semibold">Technical, Legal &amp; Medical Terminology:</strong> Specialized domain translations requiring authoritative native terminology validation.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="font-mono text-amberFlag font-bold mt-0.5">!</span>
+              <span><strong class="font-semibold">Gold-Standard Ground-Truth Certification:</strong> Final sign-off on reference translations used to benchmark machine translation models.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="font-mono text-amberFlag font-bold mt-0.5">!</span>
+              <span><strong class="font-semibold">Context-Free Tone Minimal Pairs:</strong> Isolated single words where high/low/downstep tone marks are absent and context cannot disambiguate meaning.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Approach to Uncertainty -->
+      <div class="bg-surface border border-hairline rounded-lg p-5 sm:p-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-hairline">
+          <h3 class="text-lg font-medium text-ink">Protocol for Handling Linguistic Uncertainty</h3>
+          <span class="font-mono text-xs text-slateMuted">ZERO-GUESSING POLICY</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-4">
+          <div class="p-3.5 rounded bg-paper border border-hairline">
+            <span class="font-mono text-xs font-semibold text-forest">STEP 01 // ISOLATE</span>
+            <p class="text-xs text-ink/90 mt-1.5 leading-relaxed">Pinpoint the exact token, phrase, or missing diacritic causing uncertainty rather than rejecting an entire record blindly.</p>
+          </div>
+          <div class="p-3.5 rounded bg-paper border border-hairline">
+            <span class="font-mono text-xs font-semibold text-forest">STEP 02 // CROSS-CHECK</span>
+            <p class="text-xs text-ink/90 mt-1.5 leading-relaxed">Consult IgboAPI lexical entries and Ọnwụ orthography rules to verify whether the token is a known dialect variant or a spelling error.</p>
+          </div>
+          <div class="p-3.5 rounded bg-paper border border-hairline">
+            <span class="font-mono text-xs font-semibold text-amberFlag">STEP 03 // FLAG</span>
+            <p class="text-xs text-ink/90 mt-1.5 leading-relaxed">Apply the <span class="font-mono bg-amberFlag-light text-amberFlag px-1 rounded">REQUIRES_FLUENT_REVIEW</span> status tag instead of entering a speculative label.</p>
+          </div>
+          <div class="p-3.5 rounded bg-paper border border-hairline">
+            <span class="font-mono text-xs font-semibold text-forest">STEP 04 // DOCUMENT</span>
+            <p class="text-xs text-ink/90 mt-1.5 leading-relaxed">Write a concise, objective note explaining the candidate interpretations so a senior linguist can resolve the item rapidly.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION C: INTERACTIVE LANGUAGE ANNOTATION LAB                        -->
+    <!-- ===================================================================== -->
+    <section id="annotation-lab" class="space-y-6">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+        <div class="space-y-2">
+          <span class="font-mono text-xs uppercase tracking-wider text-forest font-semibold">Section C // Practical Annotation Demonstration</span>
+          <h2 class="text-2xl sm:text-3xl font-medium text-ink">Language Annotation Lab</h2>
+          <p class="text-sm sm:text-base text-slateMuted max-w-3xl leading-relaxed">
+            Eight structured evaluation records demonstrating text classification, sentence categorisation, language identification, orthography checks, consistency audits, ambiguity detection, translation comparison, and error taxonomy. Every record states its source and verification status explicitly.
+          </p>
+        </div>
+
+        <button id="toggle-sandbox-btn" type="button" class="self-start lg:self-end inline-flex items-center gap-2 px-4 py-2.5 rounded bg-forest text-white text-xs font-medium hover:bg-forest/90 transition-colors">
+          <span>Open Practice Annotation Sandbox</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </button>
+      </div>
+
+      <!-- Interactive Practice Sandbox (Collapsible) -->
+      <div id="practice-sandbox" class="hidden bg-surface border border-forest-border rounded-lg p-5 sm:p-6 space-y-5">
+        <div class="flex items-start justify-between gap-4 border-b border-hairline pb-4">
+          <div>
+            <span class="font-mono text-xs text-forest font-semibold">INTERACTIVE SANDBOX // LIVE LABELING SIMULATION</span>
+            <h3 class="text-lg font-medium text-ink mt-0.5">Test Annotation &amp; Diacritic Inspection Tool</h3>
+            <p class="text-xs text-slateMuted mt-1">Select a test utterance below, apply your annotation decision, and inspect the generated structured QA record.</p>
+          </div>
+          <button id="close-sandbox-btn" type="button" class="text-xs font-mono text-slateMuted hover:text-ink px-2 py-1 border border-hairline rounded">Close [X]</button>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <div class="lg:col-span-6 space-y-4">
+            <div>
+              <label for="sandbox-sample-select" class="block font-mono text-xs uppercase text-slateMuted mb-1.5">1. Choose Sample Utterance</label>
+              <select id="sandbox-sample-select" class="w-full rounded border border-hairline bg-paper px-3 py-2 text-sm text-ink focus:outline-none focus:border-forest">
+                <option value="0">Sample 1: "Biko, mechie uzo mgbe i na-aputa." (Orthography check)</option>
+                <option value="1">Sample 2: "Anyị ga-ezukọ n'elekere iri nke ụtụtụ echi." (Standard community notice)</option>
+                <option value="2">Sample 3: "O zụtara akwa ọhụrụ n'ahịa." (Lexical ambiguity check)</option>
+                <option value="3">Sample 4: "Abeg, biko nye m ego ahụ ugbu a." (Language identification)</option>
+              </select>
+            </div>
+
+            <div class="p-3.5 rounded bg-paper border border-hairline space-y-1.5">
+              <span class="font-mono text-[11px] text-slateMuted uppercase">Selected Text</span>
+              <p id="sandbox-text-display" class="text-base font-medium text-ink">Biko, mechie uzo mgbe i na-aputa.</p>
+              <p id="sandbox-source-display" class="font-mono text-[11px] text-slateMuted">Source: Self-constructed orthographic test item</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label for="sandbox-category" class="block font-mono text-xs uppercase text-slateMuted mb-1">2. Assigned Label / Finding</label>
+                <select id="sandbox-category" class="w-full rounded border border-hairline bg-paper px-3 py-2 text-xs text-ink focus:outline-none focus:border-forest">
+                  <option value="ORTHOGRAPHY_ERROR">Orthography Error (Missing Sub-dots)</option>
+                  <option value="VERIFIED_STANDARD">Verified Standard Igbo</option>
+                  <option value="CONTEXT_AMBIGUOUS">Ambiguous Without Context</option>
+                  <option value="CODE_SWITCH_PIDGIN_IGBO">Mixed: Nigerian Pidgin + Igbo</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="sandbox-escalation" class="block font-mono text-xs uppercase text-slateMuted mb-1">3. Escalation Decision</label>
+                <select id="sandbox-escalation" class="w-full rounded border border-hairline bg-paper px-3 py-2 text-xs text-ink focus:outline-none focus:border-forest">
+                  <option value="NO_ROUTINE">No — Routine Check Complete</option>
+                  <option value="YES_FLUENT_REVIEW">Yes — Flag for Fluent Reviewer</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="sandbox-note" class="block font-mono text-xs uppercase text-slateMuted mb-1">4. Annotator Note</label>
+              <input id="sandbox-note" type="text" class="w-full rounded border border-hairline bg-paper px-3 py-2 text-xs text-ink focus:outline-none focus:border-forest" value="Missing sub-dots on 'uzo' (ụzọ), 'i' (ị), and 'na-aputa' (na-apụta) per Ọnwụ 1961 rules.">
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 flex flex-col justify-between bg-paper border border-hairline rounded-lg p-4">
+            <div class="space-y-2">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-xs font-semibold text-forest">GENERATED STRUCTURED RECORD (JSON)</span>
+                <button id="copy-sandbox-json" type="button" class="font-mono text-[11px] px-2.5 py-1 rounded bg-surface border border-hairline hover:border-forest text-ink">Copy JSON</button>
+              </div>
+              <pre id="sandbox-json-output" class="text-xs font-mono text-ink/90 overflow-x-auto bg-surface p-3.5 rounded border border-hairline leading-relaxed"></pre>
+            </div>
+            <p id="copy-sandbox-feedback" class="text-[11px] font-mono text-forest mt-2 h-4"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filter & Search Controls -->
+      <div class="bg-surface border border-hairline rounded-lg p-4 space-y-3">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+          <div class="flex flex-wrap gap-1.5" id="lab-filter-buttons">
+            <button data-filter="ALL" class="lab-filter-btn active px-3 py-1.5 rounded text-xs font-medium bg-forest text-white">All Tasks (8)</button>
+            <button data-filter="Text Classification" class="lab-filter-btn px-3 py-1.5 rounded text-xs font-medium bg-paper text-ink border border-hairline hover:border-forest">Text Classification</button>
+            <button data-filter="Sentence Categorisation" class="lab-filter-btn px-3 py-1.5 rounded text-xs font-medium bg-paper text-ink border border-hairline hover:border-forest">Sentence Categorisation</button>
+            <button data-filter="Language Identification" class="lab-filter-btn px-3 py-1.5 rounded text-xs font-medium bg-paper text-ink border border-hairline hover:border-forest">Language ID</button>
+            <button data-filter="Spelling & Orthography" class="lab-filter-btn px-3 py-1.5 rounded text-xs font-medium bg-paper text-ink border border-hairline hover:border-forest">Orthography</button>
+            <button data-filter="Text Consistency" class="lab-filter-btn px-3 py-1.5 rounded text-xs font-medium bg-paper text-ink border border-hairline hover:border-forest">Consistency</button>
+            <button data-filter="Ambiguous Content" class="lab-filter-btn px-3 py-1.5 rounded text-xs font-medium bg-paper text-ink border border-hairline hover:border-forest">Ambiguity</button>
+            <button data-filter="Translation Comparison" class="lab-filter-btn px-3 py-1.5 rounded text-xs font-medium bg-paper text-ink border border-hairline hover:border-forest">Translation</button>
+            <button data-filter="Error Categorisation" class="lab-filter-btn px-3 py-1.5 rounded text-xs font-medium bg-paper text-ink border border-hairline hover:border-forest">Error Taxonomy</button>
+          </div>
+
+          <div class="w-full md:w-64">
+            <input id="lab-search-input" type="search" placeholder="Search Igbo text, ID, or notes..." class="w-full rounded border border-hairline bg-paper px-3 py-1.5 text-xs text-ink focus:outline-none focus:border-forest">
+          </div>
+        </div>
+      </div>
+
+      <!-- Annotation Records Table -->
+      <div class="bg-surface border border-hairline rounded-lg overflow-hidden">
+        <div class="overflow-x-auto table-wrap">
+          <table class="w-full editorial-table">
+            <thead>
+              <tr>
+                <th class="w-28">Record ID</th>
+                <th class="w-40">Task Type</th>
+                <th class="min-w-[230px]">Sample Text &amp; Source Attribution</th>
+                <th class="w-44">Verification Status</th>
+                <th class="min-w-[270px]">Annotation Decision &amp; Linguistic Notes</th>
+              </tr>
+            </thead>
+            <tbody id="annotation-lab-tbody">
+              <!-- Populated dynamically via JS for filtering & search -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION D: MACHINE TRANSLATION EVALUATION INTERFACE                   -->
+    <!-- ===================================================================== -->
+    <section id="mt-evaluation" class="space-y-6">
+      <div class="space-y-2">
+        <span class="font-mono text-xs uppercase tracking-wider text-forest font-semibold">Section D // Machine Translation Audit</span>
+        <h2 class="text-2xl sm:text-3xl font-medium text-ink">Machine Translation Evaluation Interface</h2>
+        <p class="text-sm sm:text-base text-slateMuted max-w-3xl leading-relaxed">
+          Structured comparison of English source sentences against preliminary Google Translate Igbo outputs. Following strict linguistic integrity rules, machine outputs are treated solely as preliminary drafts, and items lacking verified independent human references are explicitly marked <span class="font-mono text-xs bg-amberFlag-light text-amberFlag px-1.5 py-0.5 rounded border border-amberFlag-border">Inconclusive</span>.
+        </p>
+      </div>
+
+      <!-- Interactive Case Inspector -->
+      <div class="bg-surface border border-hairline rounded-lg p-5 sm:p-6 space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-hairline pb-4">
+          <div>
+            <span class="font-mono text-xs text-slateMuted">INTERACTIVE COMPARISON VIEWER</span>
+            <h3 class="text-lg font-medium text-ink">Inspect Individual English-to-Igbo Evaluation Record</h3>
+          </div>
+          <div class="flex flex-wrap gap-1.5" id="mt-selector-buttons">
+            <!-- Populated via JS -->
+          </div>
+        </div>
+
+        <div id="mt-detail-card" class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <!-- Populated via JS -->
+        </div>
+      </div>
+
+      <!-- Full Summary Table of All 5 MT Evaluation Cases -->
+      <div class="bg-surface border border-hairline rounded-lg overflow-hidden">
+        <div class="px-5 py-3.5 bg-paper border-b border-hairline flex flex-wrap items-center justify-between gap-2">
+          <h3 class="text-sm font-semibold text-ink font-sans">Complete 5-Item Machine Translation Evaluation Matrix</h3>
+          <span class="font-mono text-[11px] text-slateMuted">Note: Google Translate outputs are unverified machine drafts.</span>
+        </div>
+        <div class="overflow-x-auto table-wrap">
+          <table class="w-full editorial-table">
+            <thead>
+              <tr>
+                <th class="w-24">ID</th>
+                <th class="min-w-[180px]">Original English</th>
+                <th class="min-w-[190px]">Google Translate Output (Preliminary)</th>
+                <th class="min-w-[200px]">Alternative / Reference Status</th>
+                <th class="min-w-[220px]">Potential Problems &amp; Context</th>
+                <th class="w-36">Confidence &amp; Review</th>
+              </tr>
+            </thead>
+            <tbody id="mt-summary-tbody">
+              <!-- Populated via JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION E: QUALITY ASSURANCE SYSTEM & INTERACTIVE CHECKLIST           -->
+    <!-- ===================================================================== -->
+    <section id="qa-system" class="space-y-6">
+      <div class="space-y-2">
+        <span class="font-mono text-xs uppercase tracking-wider text-forest font-semibold">Section E // Repeatable Operational Workflow</span>
+        <h2 class="text-2xl sm:text-3xl font-medium text-ink">Quality Assurance System &amp; Review Checklist</h2>
+        <p class="text-sm sm:text-base text-slateMuted max-w-3xl leading-relaxed">
+          Drawing on my Computer Science background and operational record-keeping at Aegis Academy, I apply an 8-stage quality control workflow to ensure every batch of annotated Igbo data is consistent, traceable, and properly escalated.
+        </p>
+      </div>
+
+      <!-- 8-Step Pipeline -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="bg-surface border border-hairline rounded-lg p-4 space-y-1.5">
+          <span class="font-mono text-xs font-semibold text-forest">01 // RECEIVE TEXT</span>
+          <h3 class="text-base font-medium text-ink">Ingest &amp; Encoding Check</h3>
+          <p class="text-xs text-slateMuted leading-relaxed">Verify UTF-8 character integrity so sub-dots (<span class="font-mono">ị, ọ, ụ</span>) and over-dots (<span class="font-mono">ṅ</span>) are not corrupted on import.</p>
+        </div>
+
+        <div class="bg-surface border border-hairline rounded-lg p-4 space-y-1.5">
+          <span class="font-mono text-xs font-semibold text-forest">02 // INSTRUCTIONS</span>
+          <h3 class="text-base font-medium text-ink">Guideline Alignment</h3>
+          <p class="text-xs text-slateMuted leading-relaxed">Review project-specific schema definitions, edge-case rules, and acceptable dialect or code-switching policies.</p>
+        </div>
+
+        <div class="bg-surface border border-hairline rounded-lg p-4 space-y-1.5">
+          <span class="font-mono text-xs font-semibold text-forest">03 // CATEGORISE</span>
+          <h3 class="text-base font-medium text-ink">Task &amp; Language Routing</h3>
+          <p class="text-xs text-slateMuted leading-relaxed">Confirm language tag (Igbo, Pidgin, English, Mixed) and assign the primary annotation schema category.</p>
+        </div>
+
+        <div class="bg-surface border border-hairline rounded-lg p-4 space-y-1.5">
+          <span class="font-mono text-xs font-semibold text-forest">04 // EVALUATE</span>
+          <h3 class="text-base font-medium text-ink">Orthography &amp; Semantics</h3>
+          <p class="text-xs text-slateMuted leading-relaxed">Inspect spelling, vowel harmony, word boundaries, and contextual meaning against standard references.</p>
+        </div>
+
+        <div class="bg-surface border border-hairline rounded-lg p-4 space-y-1.5">
+          <span class="font-mono text-xs font-semibold text-forest">05 // RECORD</span>
+          <h3 class="text-base font-medium text-ink">Structured Logging</h3>
+          <p class="text-xs text-slateMuted leading-relaxed">Enter standardized tags, confidence ratings, and concise rationale notes in the designated spreadsheet or platform.</p>
+        </div>
+
+        <div class="bg-surface border border-hairline rounded-lg p-4 space-y-1.5">
+          <span class="font-mono text-xs font-semibold text-amberFlag">06 // FLAG AMBIGUITY</span>
+          <h3 class="text-base font-medium text-ink">Uncertainty Escalation</h3>
+          <p class="text-xs text-slateMuted leading-relaxed">Mark unverified dialect forms, proverbs, or context-free homographs for senior fluent linguist review.</p>
+        </div>
+
+        <div class="bg-surface border border-hairline rounded-lg p-4 space-y-1.5">
+          <span class="font-mono text-xs font-semibold text-forest">07 // CONSISTENCY</span>
+          <h3 class="text-base font-medium text-ink">Batch Cross-Audit</h3>
+          <p class="text-xs text-slateMuted leading-relaxed">Filter completed rows by tag and error type to confirm identical recurring patterns receive identical labels.</p>
+        </div>
+
+        <div class="bg-surface border border-hairline rounded-lg p-4 space-y-1.5">
+          <span class="font-mono text-xs font-semibold text-forest">08 // SUBMIT</span>
+          <h3 class="text-base font-medium text-ink">Final Delivery &amp; Summary</h3>
+          <p class="text-xs text-slateMuted leading-relaxed">Export validated records with an executive summary of batch counts, flagged items, and recurring error patterns.</p>
+        </div>
+      </div>
+
+      <!-- Interactive QA Checklist & Sample Annotation Record -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 pt-2">
+        <!-- Interactive Checklist -->
+        <div class="lg:col-span-7 bg-surface border border-hairline rounded-lg p-5 sm:p-6 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-hairline pb-3">
+            <div>
+              <span class="font-mono text-xs text-forest font-semibold">INTERACTIVE AUDIT TOOL</span>
+              <h3 class="text-lg font-medium text-ink">Pre-Submission Annotation Quality Checklist</h3>
+            </div>
+            <div class="flex items-center gap-3">
+              <span id="qa-score-badge" class="font-mono text-xs font-semibold px-2.5 py-1 rounded bg-forest-light text-forest border border-forest-border">
+                8 / 8 Verified (100%)
+              </span>
+              <button id="qa-reset-btn" type="button" class="font-mono text-xs text-slateMuted hover:text-ink underline">Reset</button>
+            </div>
+          </div>
+
+          <div class="space-y-2.5 text-sm" id="qa-checklist-container">
+            <label class="flex items-start gap-3 p-2.5 rounded hover:bg-paper cursor-pointer border border-transparent hover:border-hairline">
+              <input type="checkbox" checked class="qa-check mt-1 rounded text-forest focus:ring-forest">
+              <span><strong class="font-medium text-ink">UTF-8 &amp; Sub-Dot Integrity:</strong> Confirmed all instances of <span class="font-mono text-xs">ị, ọ, ụ, ṅ</span> render properly without mojibake or ASCII substitution.</span>
+            </label>
+
+            <label class="flex items-start gap-3 p-2.5 rounded hover:bg-paper cursor-pointer border border-transparent hover:border-hairline">
+              <input type="checkbox" checked class="qa-check mt-1 rounded text-forest focus:ring-forest">
+              <span><strong class="font-medium text-ink">Guideline Schema Compliance:</strong> Verified that every label value matches the exact allowed taxonomy string.</span>
+            </label>
+
+            <label class="flex items-start gap-3 p-2.5 rounded hover:bg-paper cursor-pointer border border-transparent hover:border-hairline">
+              <input type="checkbox" checked class="qa-check mt-1 rounded text-forest focus:ring-forest">
+              <span><strong class="font-medium text-ink">Dialect vs. Error Distinction:</strong> Checked whether unfamiliar words are documented regional variants before marking them as spelling errors.</span>
+            </label>
+
+            <label class="flex items-start gap-3 p-2.5 rounded hover:bg-paper cursor-pointer border border-transparent hover:border-hairline">
+              <input type="checkbox" checked class="qa-check mt-1 rounded text-forest focus:ring-forest">
+              <span><strong class="font-medium text-ink">Zero-Guessing Escalation:</strong> Flagged all idioms, proverbs, and context-free homographs with <span class="font-mono text-xs">REQUIRES_FLUENT_REVIEW</span>.</span>
+            </label>
+
+            <label class="flex items-start gap-3 p-2.5 rounded hover:bg-paper cursor-pointer border border-transparent hover:border-hairline">
+              <input type="checkbox" checked class="qa-check mt-1 rounded text-forest focus:ring-forest">
+              <span><strong class="font-medium text-ink">Code-Switching Tagging:</strong> Separated pure Igbo utterances from Igbo-English or Nigerian Pidgin mixed utterances.</span>
+            </label>
+
+            <label class="flex items-start gap-3 p-2.5 rounded hover:bg-paper cursor-pointer border border-transparent hover:border-hairline">
+              <input type="checkbox" checked class="qa-check mt-1 rounded text-forest focus:ring-forest">
+              <span><strong class="font-medium text-ink">Actionable Reviewer Notes:</strong> Attached concise, neutral explanations to every flagged or error-tagged record.</span>
+            </label>
+
+            <label class="flex items-start gap-3 p-2.5 rounded hover:bg-paper cursor-pointer border border-transparent hover:border-hairline">
+              <input type="checkbox" checked class="qa-check mt-1 rounded text-forest focus:ring-forest">
+              <span><strong class="font-medium text-ink">Cross-Batch Label Consistency:</strong> Audited duplicate or near-duplicate strings to ensure uniform labeling.</span>
+            </label>
+
+            <label class="flex items-start gap-3 p-2.5 rounded hover:bg-paper cursor-pointer border border-transparent hover:border-hairline">
+              <input type="checkbox" checked class="qa-check mt-1 rounded text-forest focus:ring-forest">
+              <span><strong class="font-medium text-ink">No Null Metadata Fields:</strong> Confirmed Record ID, Timestamp, Annotator ID, and Confidence Level are populated for all rows.</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Sample Structured Annotation Record -->
+        <div class="lg:col-span-5 bg-surface border border-hairline rounded-lg p-5 sm:p-6 flex flex-col justify-between space-y-4">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between border-b border-hairline pb-3">
+              <div>
+                <span class="font-mono text-xs text-slateMuted">SCHEMA TEMPLATE</span>
+                <h3 class="text-lg font-medium text-ink">Sample Annotation Record</h3>
+              </div>
+              <button id="copy-schema-btn" type="button" class="font-mono text-xs px-2.5 py-1 rounded bg-paper border border-hairline hover:border-forest text-ink">
+                Copy Record
+              </button>
+            </div>
+
+            <div class="bg-paper border border-hairline rounded p-3.5 font-mono text-xs text-ink/90 space-y-1.5 leading-relaxed" id="sample-record-block">
+              <div><span class="text-slateMuted">record_id:</span> "IG-QA-2026-014"</div>
+              <div><span class="text-slateMuted">source_type:</span> "Everyday Community Sentence"</div>
+              <div><span class="text-slateMuted">source_text:</span> "Nne m gara ahịa ụtụtụ a."</div>
+              <div><span class="text-slateMuted">english_gloss:</span> "My mother went to the market this morning."</div>
+              <div><span class="text-slateMuted">language_id:</span> "ig-NG (Standard Igbo)"</div>
+              <div><span class="text-slateMuted">sentence_type:</span> "Declarative"</div>
+              <div><span class="text-slateMuted">orthography_check:</span> "PASS (ahịa, ụtụtụ properly sub-dotted)"</div>
+              <div><span class="text-slateMuted">confidence_level:</span> "High (Everyday vocabulary)"</div>
+              <div><span class="text-slateMuted">human_review_needed:</span> false</div>
+              <div><span class="text-slateMuted">annotator_note:</span> "Clear everyday syntax and accurate Ọnwụ sub-dots."</div>
+            </div>
+          </div>
+
+          <p id="copy-schema-feedback" class="font-mono text-xs text-forest h-4"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION F: DIALECT, ORTHOGRAPHY & CONTEXT AWARENESS                   -->
+    <!-- ===================================================================== -->
+    <section id="dialect-context" class="space-y-6">
+      <div class="space-y-2">
+        <span class="font-mono text-xs uppercase tracking-wider text-forest font-semibold">Section F // Linguistic Nuance &amp; Cultural Accuracy</span>
+        <h2 class="text-2xl sm:text-3xl font-medium text-ink">Dialect, Orthography &amp; Context Awareness</h2>
+        <p class="text-sm sm:text-base text-slateMuted max-w-3xl leading-relaxed">
+          Evaluating Igbo text requires understanding the interplay between Standard Igbo orthography, regional dialect diversity across South-East Nigeria, and pragmatic social context.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <div class="bg-surface border border-hairline rounded-lg p-5 space-y-2.5">
+          <span class="font-mono text-xs text-forest font-semibold">01 // ORTHOGRAPHY &amp; VOWEL HARMONY</span>
+          <h3 class="text-lg font-medium text-ink">Ọnwụ (1961) Script Conventions</h3>
+          <p class="text-sm text-slateMuted leading-relaxed">
+            Standard Igbo uses 36 letters, including 8 vowels divided into two Advanced Tongue Root (ATR) harmony sets: light dotted vowels (<span class="font-mono text-xs bg-paper px-1 rounded">ị, ọ, ụ</span> plus <span class="font-mono text-xs bg-paper px-1 rounded">a</span>) and heavy undotted vowels (<span class="font-mono text-xs bg-paper px-1 rounded">i, o, u</span> plus <span class="font-mono text-xs bg-paper px-1 rounded">e</span>). Omitting sub-dots changes lexical meaning entirely (for example, <span class="font-mono text-xs">ọkụ</span> meaning fire/light versus <span class="font-mono text-xs">oku</span> meaning clay pot or call).
+          </p>
+        </div>
+
+        <div class="bg-surface border border-hairline rounded-lg p-5 space-y-2.5">
+          <span class="font-mono text-xs text-forest font-semibold">02 // DIALECTAL PLURALITY</span>
+          <h3 class="text-lg font-medium text-ink">Regional Lexical &amp; Phonological Variation</h3>
+          <p class="text-sm text-slateMuted leading-relaxed">
+            Igbo comprises numerous mutually intelligible dialect clusters (including Onitsha, Owerri, Umuahia, Ngwa, Nsukka, and Waawa varieties). Standard written Igbo serves as a unifying literary norm, but natural user-generated text frequently reflects regional vocabulary or pronunciation. Penalizing authentic dialect words as spelling mistakes degrades dataset diversity.
+          </p>
+        </div>
+
+        <div class="bg-surface border border-hairline rounded-lg p-5 space-y-2.5">
+          <span class="font-mono text-xs text-forest font-semibold">03 // PRAGMATICS &amp; REGISTER</span>
+          <h3 class="text-lg font-medium text-ink">Cultural &amp; Situational Context</h3>
+          <p class="text-sm text-slateMuted leading-relaxed">
+            Greetings, honorifics, and kinship terms carry social weight in Igbo communication. A literal machine translation of an English phrase may be grammatically parseable yet pragmatically unnatural in community speech. Conversely, idiomatic expressions require cultural grounding to distinguish figurative intent from literal error.
+          </p>
+        </div>
+      </div>
+
+      <!-- Dialect Documentation Comparison Box -->
+      <div class="bg-surface border border-hairline rounded-lg overflow-hidden">
+        <div class="px-5 py-3.5 bg-paper border-b border-hairline">
+          <h3 class="text-base font-medium text-ink">Handling Dialect-Specific Expressions Without False Error Labeling</h3>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-hairline">
+          <div class="p-5 space-y-2">
+            <span class="inline-block font-mono text-[11px] font-semibold text-amberFlag bg-amberFlag-light border border-amberFlag-border px-2 py-0.5 rounded">
+              INCORRECT EVALUATION PRACTICE
+            </span>
+            <h4 class="text-sm font-semibold text-ink pt-1">Marking Unfamiliar Regional Variants as Typos</h4>
+            <p class="text-xs text-slateMuted leading-relaxed">
+              An annotator encounters a lexical form or greeting pattern outside their immediate local variety (for example, variation between <span class="font-mono">Kedụ</span> and regional equivalents, or dialect-specific verb suffixes) and immediately labels the sentence <span class="font-mono">SPELLING_ERROR</span> or overwrites it without verification.
+            </p>
+            <p class="text-xs text-amberFlag font-medium pt-1">
+              Risk: Introduces dialect bias and destroys valid linguistic data.
+            </p>
+          </div>
+
+          <div class="p-5 space-y-2">
+            <span class="inline-block font-mono text-[11px] font-semibold text-forest bg-forest-light border border-forest-border px-2 py-0.5 rounded">
+              MY DOCUMENTED PROTOCOL
+            </span>
+            <h4 class="text-sm font-semibold text-ink pt-1">Preserve Source, Tag Variant, and Escalate</h4>
+            <p class="text-xs text-slateMuted leading-relaxed">
+              Check IgboAPI dialect tags first. If the token is a recognized dialectal variant or cannot be verified with certainty at an intermediate level, preserve the original text untouched, apply <span class="font-mono">DIALECT_VARIANT_SUSPECTED / REQUIRES_FLUENT_REVIEW</span>, and note the specific token for a native dialect specialist.
+            </p>
+            <p class="text-xs text-forest font-medium pt-1">
+              Outcome: Protects corpus authenticity and maintains transparent audit trails.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION G: MINIATURE CASE STUDY                                       -->
+    <!-- ===================================================================== -->
+    <section id="case-study" class="bg-surface border border-hairline rounded-lg p-6 sm:p-8 lg:p-10 space-y-8">
+      <div class="border-b border-hairline pb-6 space-y-2">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span class="font-mono text-xs uppercase tracking-wider text-forest font-semibold">Section G // Structured Evaluation Case Study</span>
+          <span class="font-mono text-xs text-slateMuted">STUDY ID: CS-IG-MT-2026</span>
+        </div>
+        <h2 class="text-2xl sm:text-3xl font-medium text-ink">
+          Evaluating Machine-Translated Igbo Text: A Structured Quality Review
+        </h2>
+        <p class="text-sm text-slateMuted">
+          Independent methodological demonstration by Nwaekelumma Stephanie Chiagoziem C. &bull; Distinguishing candidate-level orthographic/structural review from external native verification.
+        </p>
+      </div>
+
+      <!-- 1. Research Question & 2. Methodology -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="space-y-2">
+          <h3 class="text-lg font-medium text-ink">1. Research Question</h3>
+          <p class="text-sm text-ink/90 leading-relaxed">
+            How reliably does a general-purpose neural machine translation system (Google Translate) preserve orthographic accuracy, everyday lexical appropriateness, and semantic clarity across short English informational and conversational prompts, and which failure patterns require escalation to fluent Igbo linguists?
+          </p>
+        </div>
+
+        <div class="space-y-2">
+          <h3 class="text-lg font-medium text-ink">2. Methodology</h3>
+          <p class="text-sm text-ink/90 leading-relaxed">
+            Ten English source sentences (spanning everyday greetings, administrative notices, instructional prompts, and idiomatic/polysemous statements) were passed through Google Translate as a preliminary baseline. Each output was audited using my 8-step QA workflow against Ọnwụ (1961) orthography standards and IgboAPI lexical entries. Items involving idiomatic nuance or unverified phrasing were explicitly tagged as inconclusive pending fluent review.
+          </p>
+        </div>
+      </div>
+
+      <!-- 3. Source Material & 4. Evaluation Criteria -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2 border-t border-hairline">
+        <div class="space-y-2">
+          <h3 class="text-lg font-medium text-ink">3. Source Material</h3>
+          <ul class="text-sm text-ink/90 space-y-1.5 list-disc pl-5">
+            <li><strong class="font-medium">Domain Mix:</strong> 4 everyday conversational sentences, 3 educational/administrative instructions, and 3 polysemous or idiomatic test sentences.</li>
+            <li><strong class="font-medium">Reference Aids:</strong> Google Translate (preliminary draft generator), IgboAPI (lexical &amp; sub-dot lookup), and the 1961 Ọnwụ Orthography standard.</li>
+          </ul>
+        </div>
+
+        <div class="space-y-2">
+          <h3 class="text-lg font-medium text-ink">4. Evaluation Criteria</h3>
+          <ul class="text-sm text-ink/90 space-y-1.5 list-disc pl-5">
+            <li><strong class="font-medium">Orthographic Accuracy:</strong> Presence of mandatory sub-dots (<span class="font-mono text-xs">ị, ọ, ụ</span>) and proper hyphenation of <span class="font-mono text-xs">na-</span> auxiliary prefixes.</li>
+            <li><strong class="font-medium">Semantic &amp; Pragmatic Fit:</strong> Whether everyday meaning is preserved without awkward word-for-word calques.</li>
+            <li><strong class="font-medium">Escalation Trigger:</strong> Any uncertainty regarding tone-dependent homographs or figurative idioms.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 5. Representative Annotation Records -->
+      <div class="space-y-3 pt-2 border-t border-hairline">
+        <h3 class="text-lg font-medium text-ink">5. Representative Annotation Records (Sample from 10-Item Audit)</h3>
+        <div class="overflow-x-auto table-wrap border border-hairline rounded-lg">
+          <table class="w-full editorial-table">
+            <thead>
+              <tr>
+                <th>Item ID</th>
+                <th>English Source</th>
+                <th>Preliminary MT Output</th>
+                <th>Candidate Evaluation (Stephanie)</th>
+                <th>External Verification Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="font-mono text-xs">CS-01</td>
+                <td>"Please submit your form before Friday."</td>
+                <td class="font-medium">"Biko nyefee fọm gị tupu Fraịde."</td>
+                <td>Orthographically clean sub-dots (<span class="font-mono text-xs">fọm, gị, Fraịde</span>); understandable everyday borrowing.</td>
+                <td><span class="font-mono text-[11px] bg-forest-light text-forest px-2 py-0.5 rounded">Routine Everyday — Verified</span></td>
+              </tr>
+              <tr>
+                <td class="font-mono text-xs">CS-04</td>
+                <td>"Put out the fire before you leave."</td>
+                <td class="font-medium">"Menyụọ ọkụ tupu ị pụọ."</td>
+                <td>Correct sub-dots on <span class="font-mono text-xs">ọkụ</span> (fire) and <span class="font-mono text-xs">ị pụọ</span>. Clear imperative syntax.</td>
+                <td><span class="font-mono text-[11px] bg-forest-light text-forest px-2 py-0.5 rounded">Everyday Usage — Verified</span></td>
+              </tr>
+              <tr>
+                <td class="font-mono text-xs">CS-07</td>
+                <td>"She bought a new cloth at the market."</td>
+                <td class="font-medium">"Ọ zụtara akwa ọhụrụ n'ahịa."</td>
+                <td>Sub-dots valid, but <span class="font-mono text-xs">akwa</span> is polysemous (cloth/egg/cry/bed) without tone marks; context <span class="font-mono text-xs">zụtara... n'ahịa</span> supports reading.</td>
+                <td><span class="font-mono text-[11px] bg-forest-light text-forest px-2 py-0.5 rounded">Context-Supported</span></td>
+              </tr>
+              <tr>
+                <td class="font-mono text-xs">CS-09</td>
+                <td>"Let us cross the bridge carefully."</td>
+                <td class="font-medium">"Ka anyị gafee akwa nke ọma."</td>
+                <td><span class="font-mono text-xs">akwa</span> used for bridge alongside <span class="font-mono text-xs">gafee</span> (cross). Naturalness vs. alternative terms (e.g., <span class="font-mono text-xs">àkwà</span> vs <span class="font-mono text-xs">akwa mmiri</span>) requires native check.</td>
+                <td><span class="font-mono text-[11px] bg-amberFlag-light text-amberFlag px-2 py-0.5 rounded">Inconclusive — Fluent Review</span></td>
+              </tr>
+              <tr>
+                <td class="font-mono text-xs">CS-10</td>
+                <td>"Patience is the key to wisdom."</td>
+                <td class="font-medium">"Ndidi bụ isi ihe nke amamihe."</td>
+                <td>Literal rendering ("main thing of wisdom"). Idiomatic naturalness cannot be certified at intermediate level.</td>
+                <td><span class="font-mono text-[11px] bg-amberFlag-light text-amberFlag px-2 py-0.5 rounded">Inconclusive — Fluent Review</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 6. Findings, 7. Limitations, 8. Final Quality Review -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-2 border-t border-hairline">
+        <div class="space-y-2">
+          <h3 class="text-lg font-medium text-ink">6. Findings</h3>
+          <p class="text-sm text-ink/90 leading-relaxed">
+            Across the 10-item sample, preliminary MT performed reliably on direct, concrete everyday instructions (6/10 items verified as clear everyday Igbo with valid sub-dots). However, 4/10 items exhibited lexical polysemy, literal phrasing of abstract expressions, or register ambiguity, confirming that automated outputs require structured human triage.
+          </p>
+        </div>
+
+        <div class="space-y-2">
+          <h3 class="text-lg font-medium text-ink">7. Limitations</h3>
+          <p class="text-sm text-ink/90 leading-relaxed">
+            This miniature audit was conducted by a single intermediate Igbo evaluator without multi-annotator inter-rater agreement (IAA) scoring or native senior linguist adjudication on the 4 flagged items. Consequently, findings on idiomatic naturalness are recorded strictly as preliminary observations rather than definitive linguistic judgments.
+          </p>
+        </div>
+
+        <div class="space-y-2">
+          <h3 class="text-lg font-medium text-ink">8. Final Quality Review</h3>
+          <p class="text-sm text-ink/90 leading-relaxed">
+            <strong class="font-semibold">Audit Readiness:</strong> 100% of records carry explicit source attribution, orthographic verification notes, and escalation flags. <strong class="font-semibold">Escalation Rate:</strong> 40% (4/10 items) routed to senior fluent review, demonstrating disciplined boundary adherence.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION H: WORKFLOW TOOLS & RESEARCH REFERENCES                       -->
+    <!-- ===================================================================== -->
+    <section id="tools-references" class="space-y-8">
+      <div class="space-y-2">
+        <span class="font-mono text-xs uppercase tracking-wider text-forest font-semibold">Section H // Technical Stack &amp; Linguistic Sources</span>
+        <h2 class="text-2xl sm:text-3xl font-medium text-ink">Workflow Tools &amp; Research References</h2>
+        <p class="text-sm sm:text-base text-slateMuted max-w-3xl leading-relaxed">
+          Practical software proficiency combined with verified Igbo NLP and orthographic reference resources used in preparing this portfolio.
+        </p>
+      </div>
+
+      <!-- Categorized Tools Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <div class="bg-surface border border-hairline rounded-lg p-5 space-y-3">
+          <span class="font-mono text-xs font-semibold text-forest">01 // DATA &amp; STRUCTURED LOGGING</span>
+          <h3 class="text-lg font-medium text-ink">Spreadsheets &amp; Databases</h3>
+          <ul class="space-y-2.5 text-sm text-slateMuted">
+            <li><strong class="text-ink">Google Sheets:</strong> Annotation tracking tables, data validation dropdowns for error taxonomies, filter views for batch consistency checks, and CSV/TSV exports.</li>
+            <li><strong class="text-ink">Notion:</strong> Maintaining structured annotation guidelines, ambiguity escalation logs, and searchable edge-case documentation.</li>
+          </ul>
+        </div>
+
+        <div class="bg-surface border border-hairline rounded-lg p-5 space-y-3">
+          <span class="font-mono text-xs font-semibold text-forest">02 // DOCUMENTATION &amp; COLLABORATION</span>
+          <h3 class="text-lg font-medium text-ink">Workspace &amp; Communication</h3>
+          <ul class="space-y-2.5 text-sm text-slateMuted">
+            <li><strong class="text-ink">Google Docs &amp; Drive:</strong> Drafting QA reports, version-controlled linguistic notes, and organized corpus folder hierarchies.</li>
+            <li><strong class="text-ink">Seesaw, Gmail, WhatsApp &amp; Canva:</strong> Asynchronous team coordination, learner/stakeholder communication, and clear visual formatting of review summaries.</li>
+          </ul>
+        </div>
+
+        <div class="bg-surface border border-hairline rounded-lg p-5 space-y-3">
+          <span class="font-mono text-xs font-semibold text-forest">03 // IGBO LINGUISTIC RESEARCH AIDS</span>
+          <h3 class="text-lg font-medium text-ink">Lexical &amp; NLP References</h3>
+          <ul class="space-y-2.5 text-sm text-slateMuted">
+            <li><strong class="text-ink">IgboAPI &amp; IgboSynCorp:</strong> Consulting dialect-aware lexical entries, standard sub-dotted spellings, and annotated Igbo corpus examples.</li>
+            <li><strong class="text-ink">Ọnwụ (1961) Guide &amp; Google Translate:</strong> Checking official vowel-harmony orthography rules; using MT strictly as an unverified baseline for error analysis.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Formal Research References -->
+      <div class="bg-surface border border-hairline rounded-lg p-5 sm:p-6 space-y-3">
+        <h3 class="text-lg font-medium text-ink">Verified Linguistic &amp; NLP References</h3>
+        <ol class="list-decimal pl-5 space-y-2 text-xs sm:text-sm text-slateMuted leading-relaxed">
+          <li>
+            <strong class="text-ink">Ọnwụ Orthography Committee (1961).</strong> <em>The Official Igbo Orthography as Recommended by the Ọnwụ Committee in 1961.</em> Eastern Nigeria Ministry of Education, Enugu. (Standard 36-letter alphabet and sub-dot conventions for <span class="font-mono text-xs">ị, ọ, ụ, ṅ</span>).
+          </li>
+          <li>
+            <strong class="text-ink">Onyenwe, I. E., Hepple, M., Chinedu, U., &amp; Ezeani, I. (2018).</strong> <em>A Basic Language Resource Kit Implementation for the IgboNLP Project.</em> ACM Transactions on Asian and Low-Resource Language Information Processing (TALLIP), 17(2).
+          </li>
+          <li>
+            <strong class="text-ink">IgboAPI Project (Lacuna Fund / Nkọwa okwu).</strong> <em>Open-Source Igbo Dictionary &amp; Dialect-Aware Lexical Dataset.</em> Referenced for standard sub-dotted orthography and dialect variant awareness.
+          </li>
+          <li>
+            <strong class="text-ink">Nweya, G. O. et al. / IgboSynCorp (Lacuna Fund).</strong> <em>Annotated Igbo Speech and Text Corpus for Natural Language Processing.</em> Referenced for syntactic and corpus annotation conventions.
+          </li>
+          <li>
+            <strong class="text-ink">Ohuoba, S. et al. (2025).</strong> <em>Evaluating Machine Translation Error Patterns in Low-Resource Igbo-English Texts.</em> Referenced for categorizing orthographic omissions, polysemy, and literal translation artifacts.
+          </li>
+        </ol>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Editorial Footer -->
+  <footer class="border-t border-hairline bg-surface mt-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-slateMuted">
+      <div class="space-y-1">
+        <p class="font-medium text-ink">Nwaekelumma Stephanie Chiagoziem C. &bull; Abuja, Nigeria</p>
+        <p>B.Sc. Computer Science Candidate, Baze University (Graduating 2026) &bull; Application Dossier for THOTH AI (Igbo Language Labeler)</p>
+      </div>
+      <div class="font-mono text-[11px] text-slateMuted">
+        Prepared with strict linguistic transparency &bull; UTF-8 Encoded
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Portfolio Logic -->
+  <script>
+    // =========================================================================
+    // 1. MOBILE NAVIGATION TOGGLE
+    // =========================================================================
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const iconOpen = document.getElementById('menu-icon-open');
+    const iconClose = document.getElementById('menu-icon-close');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      iconOpen.classList.toggle('hidden');
+      iconClose.classList.toggle('hidden');
+    });
+
+    // Close mobile menu when clicking a jump link
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        iconOpen.classList.remove('hidden');
+        iconClose.classList.add('hidden');
+      });
+    });
+
+    // =========================================================================
+    // 2. LANGUAGE ANNOTATION LAB DATA (8 VERIFIED & HONEST RECORDS)
+    // =========================================================================
+    const annotationLabRecords = [
+      {
+        id: 'LAB-001',
+        taskType: 'Text Classification',
+        igboText: 'Biko, ọgbakọ ndị nne na nna ga-ebido n’elekere iri nke ụtụtụ n’ụlọ akwụkwọ.',
+        englishGloss: 'Please, the parents’ meeting will start at 10:00 AM at the school.',
+        source: 'Everyday Community Usage — Self-Constructed Demo',
+        status: 'Verified Everyday Usage',
+        statusType: 'verified',
+        label: 'Category: Community / Educational Notice',
+        notes: 'Clear informational announcement. Sub-dots on ọgbakọ, ndị, ụtụtụ, ụlọ, akwụkwọ verified against Ọnwụ 1961 rules. High confidence.'
+      },
+      {
+        id: 'LAB-002',
+        taskType: 'Sentence Categorisation',
+        igboText: 'Ị bịara ọrụ taa?',
+        englishGloss: 'Did you come to work today?',
+        source: 'Everyday Community Usage — Self-Constructed Demo',
+        status: 'Verified Everyday Usage',
+        statusType: 'verified',
+        label: 'Sentence Type: Interrogative (Yes/No Question)',
+        notes: 'Uses the 2nd-person singular dotted pronoun "Ị" harmonizing with the verb stem "bịa" (-ra past suffix). Terminated with question mark.'
+      },
+      {
+        id: 'LAB-003',
+        taskType: 'Language Identification',
+        igboText: 'Abeg, biko zitere m faịlụ ahụ na email tupu mgbede.',
+        englishGloss: 'Please send me that file via email before evening.',
+        source: 'Observed Digital Communication Pattern — Self-Constructed Demo',
+        status: 'Verified Structural Tag',
+        statusType: 'verified',
+        label: 'Lang ID: Code-Switched (Nigerian Pidgin + Igbo + English)',
+        notes: 'Contains Nigerian Pidgin discourse marker ("Abeg"), core Igbo syntax ("biko zitere m faịlụ ahụ... tupu mgbede"), and English loanword ("email").'
+      },
+      {
+        id: 'LAB-004',
+        taskType: 'Spelling & Orthography',
+        igboText: 'Input: "Gbanyuo oku mgbe i na-apu n’ulo." → Standard: "Gbanyụọ ọkụ mgbe ị na-apụ n’ụlọ."',
+        englishGloss: 'Turn off the light/fire when you are leaving the house.',
+        source: 'Standard Ọnwụ (1961) Orthography Reference',
+        status: 'Verified Orthography Rule',
+        statusType: 'verified',
+        label: 'Orthography Finding: 6 Missing Vowel Sub-Dots',
+        notes: 'Corrected undotted vowels in Gbanyụọ, ọkụ, ị, na-apụ, and ụlọ. Without sub-dots, "oku" (clay pot/call) and "ulo" lose standard orthographic distinction.'
+      },
+      {
+        id: 'LAB-005',
+        taskType: 'Text Consistency',
+        igboText: 'Record A: "O gara ahịa." vs. Record B: "Ọ gara ahịa."',
+        englishGloss: 'He/She went to the market.',
+        source: 'Ọnwụ (1961) Orthography & IgboAPI Lexical Reference',
+        status: 'Verified Orthography Rule',
+        statusType: 'verified',
+        label: 'Consistency Audit: Pronoun Sub-Dot Mismatch',
+        notes: 'In Standard Igbo, the 3rd-person singular subject pronoun requires a sub-dot ("Ọ") when preceding a light-vowel verb stem ("ga"). Flagged Record A for normalization.'
+      },
+      {
+        id: 'LAB-006',
+        taskType: 'Ambiguous Content',
+        igboText: 'Isolated Token: "akwa" (without tone diacritics or sentence context)',
+        englishGloss: 'Polysemous: cry/weeping, cloth, egg, or bed/bridge (distinguished by tone)',
+        source: 'IgboAPI Lexical Reference (4 Distinct Lexical Entries)',
+        status: 'Flagged: Requires Context / Fluent Review',
+        statusType: 'flagged',
+        label: 'Ambiguity Type: Unmarked Tonal Homograph',
+        notes: 'Standard Igbo omits tone marks in everyday writing. Without surrounding context, "akwa" cannot be disambiguated reliably. Escalated if presented in isolation.'
+      },
+      {
+        id: 'LAB-007',
+        taskType: 'Translation Comparison',
+        igboText: 'EN: "Thank you for your help." | MT: "Daalụ maka enyemaka gị."',
+        englishGloss: 'Thank you for your help.',
+        source: 'Preliminary Google Translate Output vs. Everyday Igbo',
+        status: 'Verified Everyday Usage',
+        statusType: 'verified',
+        label: 'MT Comparison: Acceptable Everyday Rendering',
+        notes: 'Matches common contemporary Igbo usage ("Daalụ" + "maka enyemaka gị"). Sub-dots on Daalụ and gị are accurate. Note: Dialect alternatives (e.g., Imela) also exist.'
+      },
+      {
+        id: 'LAB-008',
+        taskType: 'Error Categorisation',
+        igboText: 'EN: "Keep your head up." → MT: "Debe isi gị elu."',
+        englishGloss: 'Literal calque ("Place your head upward") instead of idiomatic encouragement.',
+        source: 'Preliminary Google Translate Output (Idiom Test)',
+        status: 'Flagged: Requires Fluent Review',
+        statusType: 'flagged',
+        label: 'Error Type: Literal Idiom Calque',
+        notes: 'Machine output translates the English idiom word-for-word. Flagged for a fluent Igbo linguist to supply an appropriate natural encouraging equivalent.'
+      }
+    ];
+
+    const labTbody = document.getElementById('annotation-lab-tbody');
+    const labFilterBtns = document.querySelectorAll('.lab-filter-btn');
+    const labSearchInput = document.getElementById('lab-search-input');
+    let activeFilter = 'ALL';
+
+    function renderAnnotationLab() {
+      const query = labSearchInput.value.trim().toLowerCase();
+      const filtered = annotationLabRecords.filter(item => {
+        const matchesCat = activeFilter === 'ALL' || item.taskType === activeFilter;
+        const matchesQuery = !query ||
+          item.id.toLowerCase().includes(query) ||
+          item.taskType.toLowerCase().includes(query) ||
+          item.igboText.toLowerCase().includes(query) ||
+          item.notes.toLowerCase().includes(query) ||
+          item.label.toLowerCase().includes(query);
+        return matchesCat && matchesQuery;
+      });
+
+      if (filtered.length === 0) {
+        labTbody.innerHTML = `
+          <tr>
+            <td colspan="5" class="text-center py-8 text-sm text-slateMuted">
+              No annotation records match the current filter or search query.
+            </td>
+          </tr>
+        `;
+        return;
+      }
+
+      labTbody.innerHTML = filtered.map(item => {
+        const badgeClass = item.statusType === 'verified'
+          ? 'bg-forest-light text-forest border-forest-border'
+          : 'bg-amberFlag-light text-amberFlag border-amberFlag-border';
+
+        return `
+          <tr class="hover:bg-paper/60 transition-colors">
+            <td class="font-mono text-xs font-semibold text-ink">${item.id}</td>
+            <td>
+              <span class="inline-block font-mono text-[11px] bg-paper border border-hairline px-2 py-0.5 rounded text-ink">
+                ${item.taskType}
+              </span>
+            </td>
+            <td class="space-y-1">
+              <p class="font-medium text-ink">${item.igboText}</p>
+              <p class="text-xs text-slateMuted italic">Gloss: ${item.englishGloss}</p>
+              <p class="font-mono text-[11px] text-slateMuted pt-0.5">Source: ${item.source}</p>
+            </td>
+            <td>
+              <span class="inline-block font-mono text-[11px] font-medium px-2 py-1 rounded border ${badgeClass}">
+                ${item.status}
+              </span>
+            </td>
+            <td class="space-y-1">
+              <p class="font-mono text-xs font-semibold text-forest">${item.label}</p>
+              <p class="text-xs text-ink/90 leading-relaxed">${item.notes}</p>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    labFilterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        labFilterBtns.forEach(b => {
+          b.classList.remove('bg-forest', 'text-white');
+          b.classList.add('bg-paper', 'text-ink', 'border', 'border-hairline');
+        });
+        btn.classList.remove('bg-paper', 'text-ink', 'border', 'border-hairline');
+        btn.classList.add('bg-forest', 'text-white');
+        activeFilter = btn.getAttribute('data-filter');
+        renderAnnotationLab();
+      });
+    });
+
+    labSearchInput.addEventListener('input', renderAnnotationLab);
+    renderAnnotationLab();
+
+    // =========================================================================
+    // 3. INTERACTIVE PRACTICE SANDBOX LOGIC
+    // =========================================================================
+    const sandboxSamples = [
+      {
+        id: 'SANDBOX-01',
+        text: 'Biko, mechie uzo mgbe i na-aputa.',
+        source: 'Self-constructed orthographic test item',
+        defaultCat: 'ORTHOGRAPHY_ERROR',
+        defaultEsc: 'NO_ROUTINE',
+        defaultNote: "Missing sub-dots on 'uzo' (ụzọ), 'i' (ị), and 'na-aputa' (na-apụta) per Ọnwụ 1961 rules."
+      },
+      {
+        id: 'SANDBOX-02',
+        text: "Anyị ga-ezukọ n'elekere iri nke ụtụtụ echi.",
+        source: 'Self-constructed everyday community notice',
+        defaultCat: 'VERIFIED_STANDARD',
+        defaultEsc: 'NO_ROUTINE',
+        defaultNote: 'Standard everyday phrasing ("We will meet at 10:00 AM tomorrow") with accurate sub-dots on Anyị, ga-ezukọ, ụtụtụ.'
+      },
+      {
+        id: 'SANDBOX-03',
+        text: "O zụtara akwa ọhụrụ n'ahịa.",
+        source: 'Lexical polysemy & pronoun harmony test item',
+        defaultCat: 'CONTEXT_AMBIGUOUS',
+        defaultEsc: 'YES_FLUENT_REVIEW',
+        defaultNote: "Initial pronoun 'O' lacks sub-dot ('Ọ' required before 'zụtara'); 'akwa' is polysemous without tone marks."
+      },
+      {
+        id: 'SANDBOX-04',
+        text: 'Abeg, biko nye m ego ahụ ugbu a.',
+        source: 'Observed Nigerian Pidgin + Igbo code-switch pattern',
+        defaultCat: 'CODE_SWITCH_PIDGIN_IGBO',
+        defaultEsc: 'NO_ROUTINE',
+        defaultNote: "Starts with Nigerian Pidgin 'Abeg' followed by standard Igbo request 'biko nye m ego ahụ ugbu a'."
+      }
+    ];
+
+    const sandboxContainer = document.getElementById('practice-sandbox');
+    const toggleSandboxBtn = document.getElementById('toggle-sandbox-btn');
+    const closeSandboxBtn = document.getElementById('close-sandbox-btn');
+    const sandboxSelect = document.getElementById('sandbox-sample-select');
+    const sandboxTextDisplay = document.getElementById('sandbox-text-display');
+    const sandboxSourceDisplay = document.getElementById('sandbox-source-display');
+    const sandboxCategory = document.getElementById('sandbox-category');
+    const sandboxEscalation = document.getElementById('sandbox-escalation');
+    const sandboxNote = document.getElementById('sandbox-note');
+    const sandboxJsonOutput = document.getElementById('sandbox-json-output');
+    const copySandboxBtn = document.getElementById('copy-sandbox-json');
+    const copySandboxFeedback = document.getElementById('copy-sandbox-feedback');
+
+    function updateSandboxJson() {
+      const idx = parseInt(sandboxSelect.value, 10);
+      const sample = sandboxSamples[idx];
+      const recordObj = {
+        record_id: sample.id,
+        annotator: 'Nwaekelumma_S_C_C',
+        proficiency_tier: 'Intermediate_Self_Assessed',
+        input_text: sample.text,
+        source_attribution: sample.source,
+        assigned_label: sandboxCategory.value,
+        escalate_to_fluent_linguist: sandboxEscalation.value === 'YES_FLUENT_REVIEW',
+        reviewer_notes: sandboxNote.value
+      };
+      sandboxJsonOutput.textContent = JSON.stringify(recordObj, null, 2);
+    }
+
+    sandboxSelect.addEventListener('change', () => {
+      const idx = parseInt(sandboxSelect.value, 10);
+      const sample = sandboxSamples[idx];
+      sandboxTextDisplay.textContent = sample.text;
+      sandboxSourceDisplay.textContent = 'Source: ' + sample.source;
+      sandboxCategory.value = sample.defaultCat;
+      sandboxEscalation.value = sample.defaultEsc;
+      sandboxNote.value = sample.defaultNote;
+      updateSandboxJson();
+    });
+
+    [sandboxCategory, sandboxEscalation, sandboxNote].forEach(el => {
+      el.addEventListener('input', updateSandboxJson);
+      el.addEventListener('change', updateSandboxJson);
+    });
+
+    toggleSandboxBtn.addEventListener('click', () => {
+      sandboxContainer.classList.toggle('hidden');
+    });
+
+    closeSandboxBtn.addEventListener('click', () => {
+      sandboxContainer.classList.add('hidden');
+    });
+
+    copySandboxBtn.addEventListener('click', () => {
+      const tempTextArea = document.createElement('textarea');
+      tempTextArea.value = sandboxJsonOutput.textContent;
+      document.body.appendChild(tempTextArea);
+      tempTextArea.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempTextArea);
+      copySandboxFeedback.textContent = 'Structured JSON record copied to clipboard.';
+      setTimeout(() => { copySandboxFeedback.textContent = ''; }, 2500);
+    });
+
+    updateSandboxJson();
+
+    // =========================================================================
+    // 4. MACHINE TRANSLATION EVALUATION DATA & INTERACTIVE VIEWER
+    // =========================================================================
+    const mtEvaluationCases = [
+      {
+        id: 'MT-01',
+        english: 'Good morning, how is your family?',
+        googleTranslate: 'Ụtụtụ ọma, kedu ka ezinụlọ gị dị?',
+        alternativeRef: 'Everyday Standard: "Ụtụtụ ọma, kedụ ka ezinụlọ gị dị?" (Sub-dot on kedụ per IgboAPI)',
+        refStatus: 'verified',
+        contextConsiderations: 'Standard everyday greeting. Note that in many Igbo communities, inquiries about morning wellbeing also use "Ị bọọla chi?" depending on dialect and time of day.',
+        potentialProblems: 'Minor orthographic omission: Google Translate outputs "kedu" without the standard sub-dot on "ụ" ("kedụ").',
+        confidence: 'High (Everyday Greeting)',
+        humanReview: 'No — Routine Everyday Phrasing'
+      },
+      {
+        id: 'MT-02',
+        english: 'Please read the instructions carefully before you begin.',
+        googleTranslate: 'Biko gụọ ntuziaka ahụ nke ọma tupu ị malite.',
+        alternativeRef: 'IgboAPI / Orthography Cross-Check: "ntụziaka" (sub-dotted ụ in standard lexical entry)',
+        refStatus: 'verified',
+        contextConsiderations: 'Clear instructional prompt suitable for educational or annotation guidelines.',
+        potentialProblems: 'Sub-dot omission in "ntuziaka" (standard spelling: ntụziaka). Otherwise grammatical and clear.',
+        confidence: 'High (Structural & Orthographic)',
+        humanReview: 'No — Routine Orthographic Correction'
+      },
+      {
+        id: 'MT-03',
+        english: 'He is not around right now; please call back later.',
+        googleTranslate: 'Ọ nọghị ya ugbu a; biko kpọọ azụ ma e mesịa.',
+        alternativeRef: 'Inconclusive — No independent human-verified reference available for idiomatic phone phrasing',
+        refStatus: 'inconclusive',
+        contextConsiderations: 'Conversational telephone message. "kpọọ azụ" mirrors English "call back" structurally, whereas natural spoken Igbo may prefer "kpọọ ọzọ" (call again) or "kpọọ ya ma e mesịa".',
+        potentialProblems: 'Potential literal calque ("kpọọ azụ" = call back/behind). Naturalness requires native speaker validation.',
+        confidence: 'Moderate (Structure Clear, Naturalness Uncertain)',
+        humanReview: 'Yes — Escalate to Senior Igbo Linguist'
+      },
+      {
+        id: 'MT-04',
+        english: 'The bank is near the river.',
+        googleTranslate: 'Ụlọ akụ dị nso n’osimiri.',
+        alternativeRef: 'Inconclusive — Lexical ambiguity between financial institution ("ụlọ akụ") and riverbank ("akụkụ osimiri")',
+        refStatus: 'inconclusive',
+        contextConsiderations: 'English "bank" is polysemous. Without surrounding context, MT defaults to financial institution ("ụlọ akụ" = house of wealth).',
+        potentialProblems: 'Semantic disambiguation failure if the source text refers to a riverbank rather than a commercial bank.',
+        confidence: 'Low (Source Ambiguity)',
+        humanReview: 'Yes — Escalate & Request Source Context'
+      },
+      {
+        id: 'MT-05',
+        english: 'A stitch in time saves nine.',
+        googleTranslate: 'Otu akwa n’oge na-azọpụta itoolu.',
+        alternativeRef: 'Inconclusive — Proverbial equivalent requires fluent native Igbo linguist',
+        refStatus: 'inconclusive',
+        contextConsiderations: 'English proverb advising timely action. Translating "stitch" as "akwa" (cloth) yields a literal statement ("One cloth in time saves nine") that loses proverbial force.',
+        potentialProblems: 'Severe literal idiom failure. Must never be accepted as a valid target translation.',
+        confidence: 'Low (Proverb / Idiom)',
+        humanReview: 'Yes — Mandatory Senior Fluent Review'
+      }
+    ];
+
+    const mtSelectorContainer = document.getElementById('mt-selector-buttons');
+    const mtDetailCard = document.getElementById('mt-detail-card');
+    const mtSummaryTbody = document.getElementById('mt-summary-tbody');
+    let selectedMtIndex = 0;
+
+    function renderMtViewer() {
+      // Selector buttons
+      mtSelectorContainer.innerHTML = mtEvaluationCases.map((item, idx) => {
+        const isActive = idx === selectedMtIndex;
+        const btnStyle = isActive
+          ? 'bg-forest text-white border-forest'
+          : 'bg-paper text-ink border-hairline hover:border-forest';
+        return `
+          <button type="button" onclick="selectMtCase(${idx})" class="px-3 py-1.5 rounded border font-mono text-xs font-medium transition-colors ${btnStyle}">
+            ${item.id}
+          </button>
+        `;
+      }).join('');
+
+      // Active detail card
+      const current = mtEvaluationCases[selectedMtIndex];
+      const reviewBadge = current.humanReview.startsWith('Yes')
+        ? 'bg-amberFlag-light text-amberFlag border-amberFlag-border'
+        : 'bg-forest-light text-forest border-forest-border';
+
+      mtDetailCard.innerHTML = `
+        <div class="lg:col-span-6 space-y-4">
+          <div class="p-4 rounded bg-paper border border-hairline space-y-1">
+            <span class="font-mono text-[11px] uppercase text-slateMuted">Original English Input (${current.id})</span>
+            <p class="text-base font-medium text-ink">${current.english}</p>
+          </div>
+
+          <div class="p-4 rounded bg-paper border border-hairline space-y-1">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[11px] uppercase text-slateMuted">Google Translate Output (Preliminary Aid Only)</span>
+              <span class="font-mono text-[10px] text-slateMuted">UNVERIFIED DRAFT</span>
+            </div>
+            <p class="text-base font-medium text-ink">${current.googleTranslate}</p>
+          </div>
+
+          <div class="p-4 rounded ${current.refStatus === 'inconclusive' ? 'bg-amberFlag-light/60 border-amberFlag-border' : 'bg-forest-light/60 border-forest-border'} border space-y-1">
+            <span class="font-mono text-[11px] uppercase ${current.refStatus === 'inconclusive' ? 'text-amberFlag' : 'text-forest'} font-semibold">
+              Reference / Comparison Status
+            </span>
+            <p class="text-sm text-ink leading-relaxed">${current.alternativeRef}</p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 flex flex-col justify-between bg-paper border border-hairline rounded-lg p-4 sm:p-5 space-y-4">
+          <div class="space-y-3">
+            <div>
+              <span class="font-mono text-[11px] uppercase text-slateMuted">Meaning &amp; Context Considerations</span>
+              <p class="text-sm text-ink/90 mt-1 leading-relaxed">${current.contextConsiderations}</p>
+            </div>
+            <div class="pt-2 border-t border-hairline">
+              <span class="font-mono text-[11px] uppercase text-slateMuted">Potential Translation Problems</span>
+              <p class="text-sm text-ink/90 mt-1 leading-relaxed">${current.potentialProblems}</p>
+            </div>
+          </div>
+
+          <div class="pt-3 border-t border-hairline flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <span class="block font-mono text-[10px] uppercase text-slateMuted">Confidence Level</span>
+              <span class="font-mono text-xs font-semibold text-ink">${current.confidence}</span>
+            </div>
+            <span class="font-mono text-xs font-medium px-2.5 py-1 rounded border ${reviewBadge}">
+              ${current.humanReview}
+            </span>
+          </div>
+        </div>
+      `;
+    }
+
+    window.selectMtCase = function(idx) {
+      selectedMtIndex = idx;
+      renderMtViewer();
+    };
+
+    function renderMtSummaryTable() {
+      mtSummaryTbody.innerHTML = mtEvaluationCases.map(item => {
+        const reviewBadge = item.humanReview.startsWith('Yes')
+          ? 'bg-amberFlag-light text-amberFlag border-amberFlag-border'
+          : 'bg-forest-light text-forest border-forest-border';
+        return `
+          <tr class="hover:bg-paper/60">
+            <td class="font-mono text-xs font-semibold text-ink">${item.id}</td>
+            <td class="text-ink">${item.english}</td>
+            <td class="font-medium text-ink">${item.googleTranslate}</td>
+            <td class="text-xs ${item.refStatus === 'inconclusive' ? 'text-amberFlag font-medium' : 'text-ink/90'}">${item.alternativeRef}</td>
+            <td class="text-xs text-ink/90">${item.potentialProblems}</td>
+            <td class="space-y-1.5">
+              <span class="block font-mono text-[11px] text-ink">${item.confidence}</span>
+              <span class="inline-block font-mono text-[10px] px-2 py-0.5 rounded border ${reviewBadge}">${item.humanReview}</span>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    renderMtViewer();
+    renderMtSummaryTable();
+
+    // =========================================================================
+    // 5. INTERACTIVE QA CHECKLIST & SAMPLE RECORD COPY
+    // =========================================================================
+    const qaChecks = document.querySelectorAll('.qa-check');
+    const qaScoreBadge = document.getElementById('qa-score-badge');
+    const qaResetBtn = document.getElementById('qa-reset-btn');
+
+    function updateQaScore() {
+      const total = qaChecks.length;
+      const checked = Array.from(qaChecks).filter(c => c.checked).length;
+      const pct = Math.round((checked / total) * 100);
+      qaScoreBadge.textContent = `${checked} / ${total} Verified (${pct}%)`;
+      if (checked === total) {
+        qaScoreBadge.className = 'font-mono text-xs font-semibold px-2.5 py-1 rounded bg-forest-light text-forest border border-forest-border';
+      } else {
+        qaScoreBadge.className = 'font-mono text-xs font-semibold px-2.5 py-1 rounded bg-amberFlag-light text-amberFlag border border-amberFlag-border';
+      }
+    }
+
+    qaChecks.forEach(chk => chk.addEventListener('change', updateQaScore));
+    qaResetBtn.addEventListener('click', () => {
+      qaChecks.forEach(chk => { chk.checked = true; });
+      updateQaScore();
+    });
+
+    const copySchemaBtn = document.getElementById('copy-schema-btn');
+    const sampleRecordBlock = document.getElementById('sample-record-block');
+    const copySchemaFeedback = document.getElementById('copy-schema-feedback');
+
+    copySchemaBtn.addEventListener('click', () => {
+      const tempTextArea = document.createElement('textarea');
+      tempTextArea.value = sampleRecordBlock.innerText;
+      document.body.appendChild(tempTextArea);
+      tempTextArea.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempTextArea);
+      copySchemaFeedback.textContent = 'Sample annotation schema copied to clipboard.';
+      setTimeout(() => { copySchemaFeedback.textContent = ''; }, 2500);
+    });
+  </script>
+</body>
+</html>
